@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hagar Waleed portfolio</title>
+<meta name="claude:search" content="A one-page video portfolio for a reel creator, scriptwriter, videographer and on-camera host. Visitors scroll a film-credits style showcase of selected reels with view counts, filter projects by role, and open each reel. Deep green, olive, starlight cream, leather red and wine, with a blinking REC light and a running timecode.">
+<meta name="description" content="Hagar Waleed writes, lights, shoots and presents short-form video. Selected reels and ads.">
+<meta property="og:title" content="Hagar Waleed — Reel creator">
+<meta property="og:description" content="I write it, light it, shoot it, and star in it.">
+<meta property="og:image" content="https://hagar-waleed.vercel.app/og.jpg">
+<meta property="og:url" content="https://hagar-waleed.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00291C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23954130'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--green:#00291C;--olive:#687451;--star:#F0E7C2;--leather:#954130;--wine:#3B0014;--soft:#C9C6A8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--green);color:var(--star);font:16px/1.6 'DM Sans',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.an{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;margin:0;letter-spacing:.4px}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.mono{font-family:'Space Mono',monospace}
+.h2{font-size:clamp(36px,5.4vw,68px)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);background:rgba(0,41,28,.88);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid rgba(240,231,194,.12)}
+nav .rec{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;letter-spacing:.5px}
+nav .rec i{width:9px;height:9px;border-radius:50%;background:#D2553F;animation:blink 1.1s steps(1) infinite}
+nav .tc{font-size:13px;color:var(--soft)}
+nav .links{margin-left:auto;display:flex;gap:4px;font-weight:500;font-size:14px}
+nav .links a{text-decoration:none;padding:8px 10px;border-radius:999px;transition:background .2s}
+nav .links a:hover,nav .links a:focus-visible{background:rgba(240,231,194,.12);outline:none}
+.hero{position:relative;overflow:hidden;min-height:min(94svh,880px);display:grid;grid-template-columns:1fr min(40vw,560px) 1fr;align-items:center;padding:0 max(4vw,16px)}
+.hero .name{font-size:clamp(46px,8.4vw,144px);line-height:.88;color:var(--star);position:relative;z-index:3}
+.hero .l{text-align:right;padding-right:10px;animation:inL 1s cubic-bezier(.2,.7,.2,1) .15s both}
+.hero .r{padding-left:10px;animation:inR 1s cubic-bezier(.2,.7,.2,1) .15s both}
+.hero .pic{position:relative;z-index:2;align-self:end;animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}
+.hero .pic img{width:100%;height:auto;filter:drop-shadow(-10px 0 0 var(--wine))}
+.halo{position:absolute;z-index:1;left:50%;top:50%;width:min(62vw,620px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--olive);animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
+.halo::after{content:"";position:absolute;inset:7%;border-radius:50%;border:1.5px dashed rgba(240,231,194,.35);animation:spin 60s linear infinite}
+.cr{position:absolute;z-index:3;font-size:11px;line-height:1.4;letter-spacing:1.6px;text-transform:uppercase;color:var(--soft);animation:fade .8s ease both}
+.cr b{display:block;font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(15px,1.5vw,20px);letter-spacing:.4px;color:var(--star)}
+.cr::before{content:"";display:block;width:28px;height:2px;background:var(--leather);margin-bottom:7px}
+.c1{left:max(4vw,16px);top:36px;animation-delay:.5s}.c2{right:max(4vw,16px);top:36px;text-align:right;animation-delay:.65s}.c2::before,.c4::before{margin-left:auto}
+.c3{left:max(4vw,16px);bottom:84px;animation-delay:.8s}.c4{right:max(4vw,16px);bottom:84px;text-align:right;animation-delay:.95s}
+.tag{position:absolute;z-index:4;left:0;right:0;bottom:0;background:var(--wine);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:14px max(4vw,16px);font-size:14px;font-weight:500}
+.tag span:last-child{font-family:'Anton',Impact,sans-serif;font-size:17px;letter-spacing:.4px;text-transform:uppercase;color:#E8B9A2}
+@keyframes up{from{opacity:0;transform:translateY(60px)}}
+@keyframes inL{from{opacity:0;transform:translateX(-40px)}}
+@keyframes inR{from{opacity:0;transform:translateX(40px)}}
+@keyframes grow{from{opacity:0;transform:translate(-50%,-50%) scale(.7)}}
+@keyframes fade{from{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr;min-height:auto;padding-top:24px;align-items:start}
+.hero .name{font-size:clamp(58px,18vw,110px);padding:0}.hero .l{text-align:left}.hero .r{text-align:right;margin-top:-4px}
+.hero .pic{width:94%;margin:-18px auto 0}
+.halo{top:150px;transform:translateX(-50%);width:84vw}
+@keyframes grow{from{opacity:0;transform:translateX(-50%) scale(.7)}}
+.cr{display:none}.tag{position:static;margin:0 calc(-1*max(4vw,16px));font-size:13px}
+nav .tc{display:none}
+}
+</style>
+<nav aria-label="Sections">
+<span class="rec"><i aria-hidden="true"></i>REC</span>
+<span class="tc mono" id="tc" aria-hidden="true">00:00:00:00</span>
+<span class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span>
+</nav>
+<header class="hero">
+<div class="halo" aria-hidden="true"></div>
+<h1 class="name l">Hagar</h1>
+<div class="pic"><img src="hagar.webp" alt="Hagar Waleed" width="1000" height="1167" fetchpriority="high"></div>
+<p class="name r an" aria-hidden="true">Waleed</p>
+<p class="cr c1">Written by<b>Hagar Waleed</b></p>
+<p class="cr c2">Lit by<b>Hagar Waleed</b></p>
+<p class="cr c3">Shot by<b>Hagar Waleed</b></p>
+<p class="cr c4">Starring<b>Hagar Waleed</b></p>
+<p class="tag"><span>Reel creator · Scriptwriter · Videographer · On-camera host</span><span>I write it, light it, shoot it, and star in it.</span></p>
+</header>
+
+<style>
+.marq{background:var(--leather);overflow:hidden;white-space:nowrap}
+.marq div{display:inline-block;padding:11px 0;font-size:clamp(16px,2vw,22px);animation:roll 34s linear infinite}
+.marq span{color:var(--star);opacity:.55;margin:0 14px}
+@keyframes roll{to{transform:translateX(-50%)}}
+</style>
+<div class="marq an" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.how{background:var(--wine)}
+.how .lead{max-width:640px;margin-top:16px;color:#E5CDBE;font-size:17px}
+.strip{margin-top:40px;background:#260009;border-radius:6px;padding:22px 0;position:relative}
+.strip::before,.strip::after{content:"";position:absolute;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg,transparent 0 12px,var(--wine) 12px 24px)}
+.strip::before{top:7px}.strip::after{bottom:7px}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.fr{padding:18px 18px;border-left:1px dashed rgba(240,231,194,.2)}
+.fr:first-child{border-left:0}
+.fr .t{font-size:11px;color:#E8B9A2;letter-spacing:1px}
+.fr h3{font-size:22px;margin:4px 0 6px}
+.fr p{font-size:14px;line-height:1.5;color:#D9C3B6}
+@media(max-width:520px){.frames{grid-template-columns:1fr 1fr}.fr:nth-child(odd){border-left:0}}
+</style>
+<section class="band how" id="how">
+<div class="in">
+<h2 class="h2 rv">One brief. Zero handoffs.</h2>
+<p class="lead rv">Most reels pass from a writer to a DOP to a host to an editor, and the idea thins out at every step. Hagar’s pass through one person, so what gets posted is what got written.</p>
+<div class="strip rv"><div class="frames" id="frames"></div></div>
+</div>
+</section>
+
+<style>
+.work{background:var(--star);color:var(--green)}
+.work .sub{font-size:16px;font-weight:500;margin-top:8px;color:#3E4A30}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.chips button{font:500 13px 'DM Sans',sans-serif;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--olive);background:transparent;color:var(--green);cursor:pointer;transition:background .2s,color .2s}
+.chips button:hover{background:rgba(104,116,81,.15)}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--star)}
+.chips button:focus-visible,.watch:focus-visible,.ct a:focus-visible,.ct button:focus-visible{outline:2px solid var(--leather);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,262px),1fr));gap:18px;margin-top:28px}
+.pst{background:var(--green);color:var(--star);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.pst:hover{transform:translateY(-5px);box-shadow:0 14px 30px -14px rgba(0,41,28,.55)}
+.pst .im{position:relative;aspect-ratio:16/10;background:var(--wine);overflow:hidden}
+.pst .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pst:hover .im img{transform:scale(1.06)}
+.pst .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,41,28,.85))}
+.pst .no{position:absolute;z-index:1;left:10px;top:9px;font-size:10px;letter-spacing:1px;background:rgba(0,41,28,.8);padding:3px 7px;border-radius:3px}
+.pst .v{position:absolute;z-index:1;left:12px;bottom:8px;font-size:34px;line-height:1;color:var(--star)}
+.pst .v small{font:500 11px 'DM Sans',sans-serif;margin-left:4px;color:var(--soft);letter-spacing:.5px}
+.pst .bd{padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pst .kind{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#C9A27E}
+.pst h3{font-size:21px;line-height:1.08}
+.pst .lb{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:#A9B08F;display:block;margin-bottom:1px}
+.pst p{font-size:14px;line-height:1.5;color:#DCD6B6}
+.cred{border-top:1px solid rgba(240,231,194,.18);padding-top:10px;font-size:10.5px;line-height:1.75;letter-spacing:.9px;text-transform:uppercase;color:var(--soft)}
+.cred b{color:var(--star);font-weight:700}
+.watch{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 13px 0 11px;border-radius:999px;background:var(--leather);color:var(--star);font-size:13px;font-weight:700;text-decoration:none;transition:background .2s,gap .2s}
+.watch:hover{background:#A84B38;gap:10px}
+.watch svg{width:10px;height:10px;fill:currentColor}
+.pst[hidden]{display:none}
+.note{font-size:13px;margin-top:20px;color:#5A6247}
+.swipe{display:none}
+@media(max-width:600px){.grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 14px;scrollbar-width:none}.grid::-webkit-scrollbar{display:none}.pst{flex:0 0 80%;scroll-snap-align:center}.pst .im{aspect-ratio:16/9}.pst p{font-size:13.5px}.swipe{display:block;font-size:13px;font-weight:500;color:var(--olive);margin-top:14px}}
+</style>
+<section class="band work" id="work">
+<div class="in">
+<h2 class="h2 rv" style="color:var(--green)">Selected work</h2>
+<p class="sub rv">8 picks from 100+ reels. Tap a role to see where she did it.</p>
+<div class="chips rv" id="chips" role="group" aria-label="Filter by role"></div>
+<p class="swipe">Swipe through the reels →</p>
+<div class="grid" id="grid"></div>
+<p class="note">View counts from Facebook, December 2026.</p>
+</div>
+</section>
+
+<style>
+.about{background:var(--green)}
+.ab{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about .txt p{margin-top:16px;font-size:17px;color:#DCD6B6;max-width:620px}
+.jobs{display:flex;flex-direction:column;gap:10px}
+.job{background:rgba(240,231,194,.06);border:1px solid rgba(240,231,194,.14);border-radius:10px;padding:14px 16px;display:flex;gap:14px;align-items:center;transition:background .25s}
+.job:hover{background:rgba(240,231,194,.1)}
+.job img,.job .mk{width:48px;height:48px;border-radius:8px;flex:none;object-fit:cover}
+.job .mk{background:var(--olive);color:var(--star);display:grid;place-items:center;font-size:22px}
+.job h3{font-size:19px}
+.job p{font-size:14px;line-height:1.4;color:var(--soft)}
+.job .when{color:#E8B9A2;font-weight:500}
+@media(max-width:760px){.ab{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about">
+<div class="in ab">
+<div class="txt">
+<h2 class="h2 rv">The short version</h2>
+<p class="rv">Hagar came into marketing in 2024 and started where the work actually gets made: a four-month internship inside a full production team, watching a client brief turn into a content plan, a shoot and a final post. She sat with the content creators and spent most of her time with the camera crew, seeing her scripts get shot.</p>
+<p class="rv">Since March 2026 she has been the full-time content creator at Sew Tec, putting out reels almost every day: researching the product, writing the hook, lighting the set, running the camera and presenting on screen. She works the cut with the editor on Premiere and handles quick ones herself in CapCut. Camera work is the craft she is pushing hardest right now.</p>
+</div>
+<div class="jobs">
+<div class="job rv"><img src="sewtec.jpg" alt="Sew Tec logo" width="48" height="48"><div><h3>Sew Tec</h3><p>Content creator, full-time</p><p class="when">March 2026 – now</p></div></div>
+<div class="job rv"><div class="mk an" aria-hidden="true">R</div><div><h3>Rehbars agency</h3><p>Content creation intern, production team</p><p class="when">4 months</p></div></div>
+<div class="job rv"><div class="mk an" aria-hidden="true">A</div><div><h3>Ain Shams University</h3><p>Faculty of Commerce</p><p class="when">Final year</p></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.end{background:var(--wine);text-align:center}
+.end .k{font-size:13px;color:#E8B9A2;font-weight:700;letter-spacing:1px}
+.end h2{font-size:clamp(40px,7.6vw,108px);margin-top:12px}
+.end h2 span{color:#E8B9A2}
+.cts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;max-width:1040px;margin:40px auto 0}
+.ct{background:rgba(240,231,194,.06);border:1px solid rgba(240,231,194,.16);border-radius:10px;padding:16px 18px;text-align:left;display:flex;align-items:center;gap:12px}
+.ct div{flex:1}
+.ct .l{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#E8B9A2;display:block}
+.ct a{font-size:15px;font-weight:700;overflow-wrap:anywhere;text-decoration:none}
+.ct a:hover{text-decoration:underline}
+.ct button{font:500 12px 'DM Sans',sans-serif;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid rgba(240,231,194,.4);background:transparent;color:var(--star);cursor:pointer;flex:none}
+.ct button:hover{background:rgba(240,231,194,.1)}
+.fin{margin-top:52px;font-size:12px;color:#B79A90}
+</style>
+<section class="band end" id="contact">
+<p class="k rv">● THAT’S A WRAP</p>
+<h2 class="rv">Send the brief.<br><span>She’ll bring the reel.</span></h2>
+<div class="cts">
+<div class="ct rv"><div><span class="l">Email</span><a href="mailto:hagarwaleed503@gmail.com">hagarwaleed503@gmail.com</a></div><button type="button" data-c="hagarwaleed503@gmail.com">Copy</button></div>
+<div class="ct rv"><div><span class="l">Phone · WhatsApp</span><a href="https://wa.me/201034670992">01034670992</a></div><button type="button" data-c="01034670992">Copy</button></div>
+<div class="ct rv"><div><span class="l">Instagram</span><a href="https://www.instagram.com/hagarwaalid">@hagarwaalid</a></div><button type="button" data-c="https://www.instagram.com/hagarwaalid">Copy</button></div>
+</div>
+<p class="fin">Written, lit, shot and presented by Hagar Waleed · © 2026</p>
+</section>
+
+<script>
+{
+const steps=[
+["Research","Learns the product from the people who build and fix it."],
+["Hook & script","One hook per piece, written for the first two seconds."],
+["Storyboard","Frames and light planned before anyone hits record."],
+["Light & frame","Sets the camera, the lights and the composition herself."],
+["Present","Then walks into the frame and delivers it on camera."],
+["Shape the edit","Works the cut with the editor; quick ones in CapCut."]];
+const esc=s=>s.replace(/&/g,'&amp;');
+document.getElementById('frames').innerHTML=steps.map((s,i)=>`<div class="fr"><p class="t mono">TAKE ${i+1}</p><h3>${esc(s[0])}</h3><p>${s[1]}</p></div>`).join('');
+const mq=['Idea by','Written by','Lit by','Shot by','Starring'].map(c=>`${c} Hagar Waleed<span>✦</span>`).join('');
+document.getElementById('mq').innerHTML=mq+mq;
+
+const credit={Idea:"Idea by",Script:"Written by",Research:"Researched by",Storyboard:"Storyboarded by",Lighting:"Lit by",Camera:"Shot by","On-camera":"Starring",Direction:"Directed by",AI:"Generated by"};
+const P=[
+{k:"AI concept reels",t:"Using AI where a camera can’t go",v:"123K",img:"ai1.webp",u:"https://www.facebook.com/share/r/1KqtwRKtVg/",
+b:"Make products the audience sees every day feel new again in a crowded feed.",
+d:"Concepted and produced AI reels where a miniature crew works on full-size machines: a world no shoot budget could build.",r:["Idea","AI"]},
+{k:"Product walkthrough",t:"Every frame planned before the first one",v:"108K",img:"story.webp",u:"https://www.facebook.com/share/r/1GGDBeeZ8N/",
+b:"Present a full range of professional equipment, model by model, in one reel.",
+d:"Researched each model, scripted the walkthrough, storyboarded every shot and light. The presenter wore what the machines make, so the result stood in every frame.",r:["Research","Script","Storyboard","Lighting","Camera"]},
+{k:"Host-led series",t:"Set the light, hit record, walk into frame",v:"57K",img:"ser1.webp",u:"https://www.facebook.com/share/r/1FyJJWhEtb/",
+b:"An ongoing run of product demos with one host who makes technical details easy to watch.",
+d:"Every episode: learns the product from the technicians, writes the hook, sets camera and lights, then presents it. A second episode passed 56K.",r:["Research","Script","Lighting","Camera","On-camera"]},
+{k:"App launch ad",t:"Turning a service list into a scene",v:"53K",img:"app.webp",u:"https://www.facebook.com/share/v/1FErEaU6Ak/",
+b:"A short ad for the brand’s app and the services it offers beyond its core products.",
+d:"A list of services is hard to film, so she wrote it as a small everyday story people could see themselves in, then directed and shot it.",r:["Idea","Script","Direction","Camera"]},
+{k:"Product launch ad",t:"Nothing lost between script and screen",v:"52K",img:"launch.webp",u:"https://www.facebook.com/share/v/1Egsip8muE/",
+b:"A launch ad for a product with features no competitor had, on a very short deadline.",
+d:"Built the concept around those features, wrote it, shot it and stepped in front of the camera, so the idea on screen is the one on the page.",r:["Idea","Script","Lighting","Camera","On-camera"]},
+{k:"Format reset",t:"Breaking the house format",v:"16K",img:"format.webp",u:"https://www.facebook.com/share/r/1HjfAdVJ9y/",
+b:"Her first reel for a brand whose feed ran on one format, repeated.",
+d:"Pitched a different kind of reel and made it, to show the feed could carry more than one idea. 673 people shared it.",r:["Idea","Script","Camera","On-camera"]},
+{k:"Process film",t:"Following a process from start to finish",v:"15K",img:"process.webp",u:"https://www.facebook.com/share/v/1H3xJAQp9C/",
+b:"Document a full production run on a working factory floor, and prove the equipment’s speed.",
+d:"Her first on-location shoot. Mapped every stage of the line and shot it in order, so the cut plays as one story: raw material in, product out.",r:["Storyboard","Lighting","Camera"]},
+{k:"Event coverage",t:"Thirty minutes for one shot",v:"",img:"expo.webp",u:"https://www.facebook.com/share/v/1NPhyUYiDr/",
+b:"Cover the brand’s stand at an annual industry trade show.",
+d:"Locked the camera off for half an hour to get the opening timelapse, covered the floor, and wrote the lines the team delivered on camera.",r:["Script","Camera"]}];
+const roles=["All","Script","Camera","Lighting","On-camera","Storyboard","AI"];
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+const play='<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z"/></svg>';
+chips.innerHTML=roles.map(r=>`<button type="button" id="f-${r.toLowerCase()}" data-r="${r}" aria-pressed="${r==='All'}">${r}</button>`).join('');
+grid.innerHTML=P.map((p,i)=>`<article class="pst rv" data-r="${p.r.join(' ')}" style="transition-delay:${(i%3)*80}ms">
+<div class="im"><img src="${p.img}" alt="Frame from the reel" loading="lazy">
+<span class="no mono">SCENE ${String(i+1).padStart(2,'0')}</span>${p.v?`<span class="v an">${p.v}<small>VIEWS</small></span>`:`<span class="v an">30:00<small>ONE TAKE</small></span>`}</div>
+<div class="bd"><span class="kind">${p.k}</span><h3>${p.t}</h3>
+<p><span class="lb">The brief</span>${p.b}</p><p><span class="lb">What she did</span>${p.d}</p>
+<div class="cred">${p.r.map(r=>`${credit[r]} <b>Hagar Waleed</b>`).join('<br>')}</div>
+<a class="watch" href="${p.u}" target="_blank" rel="noopener">${play}Watch the reel</a>
+</div></article>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=b.dataset.r;
+chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+grid.querySelectorAll('.pst').forEach(a=>a.hidden=!(r==='All'||a.dataset.r.split(' ').includes(r)));});
+
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied'}catch(err){b.textContent='Select it'}setTimeout(()=>b.textContent='Copy',1600)}));
+
+const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('on'));
+
+const tc=document.getElementById('tc'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,t0=performance.now();
+const pad=n=>String(n).padStart(2,'0');
+function tick(){const s=(performance.now()-t0)/1000,f=Math.floor((s%1)*25);tc.textContent=`${pad(Math.floor(s/3600))}:${pad(Math.floor(s/60)%60)}:${pad(Math.floor(s)%60)}:${pad(f)}`;if(!still)requestAnimationFrame(tick)}
+tick();
+}
+</script>
+</body>
+</html>
